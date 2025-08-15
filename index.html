@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Картка товару</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="demo-wrap">
+      <article
+        class="product-card"
+        role="group"
+        aria-label="Картка товару: Навушники CloudBeat X"
+      >
+        <button
+          class="fav-btn"
+          aria-label="Додати в улюблені"
+          aria-pressed="false"
+          onclick="this.setAttribute('aria-pressed', this.getAttribute('aria-pressed')==='true' ? 'false' : 'true')"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 21s-6.716-4.418-9.193-8.23c-1.76-2.674-.62-6.285 2.34-7.42a5.28 5.28 0 0 1 5.53 1.19L12 7.06l1.323-1.52a5.28 5.28 0 0 1 5.53-1.19c2.96 1.135 4.1 4.746 2.34 7.42C18.716 16.582 12 21 12 21z"
+            />
+          </svg>
+        </button>
+        <div class="image-wrap">
+          <img
+            class="product-image"
+            src="/images/hyper-x.jpg"
+            alt="Навушники CloudBeat X, чорний колір"
+          />
+        </div>
+        <h3 class="title">
+          Навушники CloudBeat X — бездротові, з шумопоглинанням
+        </h3>
+        <p class="desc">
+          Легкі та зручні, до 40 годин автономної роботи. Підтримка швидкої
+          зарядки та Bluetooth 5.3.
+        </p>
+        <div class="price-row">
+          <div class="price">
+            <span class="old-price">2 399 ₴</span>
+            <span class="new-price">1 899 ₴</span>
+          </div>
+          <button class="add-btn" type="button">Додати в кошик</button>
+        </div>
+      </article>
+    </div>
+  </body>
+</html>
